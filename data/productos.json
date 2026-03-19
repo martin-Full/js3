@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "nombre": "celular",
+    "descripcion": "Producto de tecnolog\u00eda",
+    "precio": 5000,
+    "imagen": "./img/p1.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "netbook",
+    "descripcion": "Producto de tecnolog\u00eda",
+    "precio": 10000,
+    "imagen": "./img/p2.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "mouse",
+    "descripcion": "Producto de tecnolog\u00eda",
+    "precio": 15000,
+    "imagen": "./img/p3.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "monitor",
+    "descripcion": "Producto de tecnolog\u00eda",
+    "precio": 20000,
+    "imagen": "./img/p4.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "tele",
+    "descripcion": "Producto de tecnolog\u00eda",
+    "precio": 25000,
+    "imagen": "./img/p5.jpg"
+  },
+  {
+    "id": 6,
+    "nombre": "teclado",
+    "descripcion": "Producto de tecnolog\u00eda",
+    "precio": 30000,
+    "imagen": "./img/p6.jpg"
+  },
+  {
+    "id": 7,
+    "nombre": "webcam",
+    "descripcion": "Producto de tecnolog\u00eda",
+    "precio": 35000,
+    "imagen": "./img/p7.jpg"
+  },
+  {
+    "id": 8,
+    "nombre": "auriculares",
+    "descripcion": "Producto de tecnolog\u00eda",
+    "precio": 40000,
+    "imagen": "./img/p8.jpg"
+  }
+]
